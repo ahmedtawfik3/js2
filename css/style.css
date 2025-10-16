@@ -1,0 +1,38 @@
+body {background-color: #f7ecde;}
+h1 { font-family: "Pacifico", cursive;
+  font-weight: 500;
+  font-style: normal;
+font-size: 50px;}
+.border1 {border: dotted black 1px;}
+h2 {  font-family: "Righteous", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+font-size: 25px;
+background: linear-gradient(to right , #40a55b , #b2ac49);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;}
+.btn1 {background-color: #d1512d;
+width: fit-content;}
+table {width: 100%;
+}
+td {width: 25%;
+text-align: center;
+}
+.tr1 {border-bottom: 0.2px solid #ccc;
+    line-height: 35px;
+
+}
+.tr2 {line-height: 60px;}
+.layer {position: relative;}
+.layer::before {
+content: '';
+position: absolute;
+top: 50px;
+width: 300px;
+left: 500px;
+height: 30px;
+z-index: -3;
+background-color: #fec260;
+
+}
+
